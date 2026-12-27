@@ -64,11 +64,6 @@
     "prepare": "husky"
   },
   "private": true,
-  "pnpm": {
-    "overrides": {
-      "sass@1.99.0>immutable": "5.1.8"
-    }
-  },
   "dependencies": {
     "next": "~16.5.1",
     "react": "^19.3.1",
